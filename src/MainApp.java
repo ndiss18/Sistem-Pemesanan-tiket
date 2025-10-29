@@ -12,8 +12,6 @@ import java.util.Scanner;
  *     <li>Perhitungan total harga dan harga akhir dengan pajak</li>
  *     <li>Validasi agar harga dan jumlah tiket tidak bernilai negatif</li>
  * </ul>
- *
- * @author Andis
  */
 class TrainTicket {
     private String passengerName;

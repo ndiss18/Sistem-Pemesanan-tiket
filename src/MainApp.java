@@ -21,7 +21,7 @@ class TrainTicket {
     private String seatNumber;
     private double ticketPrice;
     private int quantity;
-
+//andis
     private static final double TAX_RATE = 0.1; // 10% pajak
 
     /**

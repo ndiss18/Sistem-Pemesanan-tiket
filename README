@@ -1,0 +1,18 @@
+# Train Ticket System
+
+Aplikasi sederhana untuk memesan tiket kereta menggunakan Java.
+
+## Fitur
+- Input data: nama, nama kereta, kursi, harga tiket, jumlah tiket.
+- Menampilkan nota tiket dengan total harga otomatis.
+
+## Cara Menjalankan
+1. Buka terminal atau IDE (IntelliJ/Eclipse).
+2. Jalankan `TrainTicket.java`.
+3. Masukkan data sesuai instruksi.
+4. Lihat hasil nota pemesanan di konsol.
+
+## Dokumentasi
+Untuk menghasilkan JavaDoc, jalankan perintah:
+```bash
+javadoc Sebelum/TrainTicket.java -d doc
